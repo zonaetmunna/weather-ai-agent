@@ -13,6 +13,11 @@ src/
   format.ts          turns weather data into short text for the model
   weather-codes.ts   WMO weather code to description
   types.ts           Location, CurrentWeather, DailyForecast, AirQuality, Units
+test/
+  server.test.ts       every tool through an in-memory MCP client, Open-Meteo mocked
+  validation.test.ts   bad arguments are rejected before any HTTP request
+  weather-codes.test.ts
+  open-meteo-mock.ts   canned Open-Meteo responses by host
 ```
 
 Layers, top to bottom: transport (`index.ts`, `http.ts`) -> MCP tools (`server.ts`) -> data (`weather.ts`) and presentation (`format.ts`). Each layer only calls the one below it.

@@ -20,6 +20,7 @@ An MCP server that gives AI assistants (Claude Desktop, Claude Code, Cursor) liv
 ```sh
 pnpm install
 pnpm build
+pnpm test                          # mocked, no network
 node dist/index.js                 # stdio (default)
 node dist/index.js --http --port 3000   # Streamable HTTP on http://127.0.0.1:3000/mcp
 ```
@@ -66,4 +67,4 @@ npx @modelcontextprotocol/inspector node dist/index.js
 | v1      | Express chatbot with LangChain, LangGraph, OpenAI and OpenWeatherMap |
 | v2      | MCP server (stdio and HTTP) with Open-Meteo, no API keys             |
 
-Not in git yet, so there are no tags.
+v1 was never in git, so it has no tag. `main` holds the code as it was when the repo was created; `v2` has the tested version.
