@@ -67,8 +67,7 @@ function describeEuropeanAqi(aqi: number): string {
 
 export function formatAirQuality(location: Location, air: AirQuality): string {
 	const value = (n: number | null, unit = 'µg/m³') => (n === null ? 'n/a' : `${n} ${unit}`);
-	const european =
-		air.europeanAqi === null ? 'n/a' : `${air.europeanAqi} (${describeEuropeanAqi(air.europeanAqi)})`;
+	const european = air.europeanAqi === null ? 'n/a' : `${air.europeanAqi} (${describeEuropeanAqi(air.europeanAqi)})`;
 
 	return [
 		`Air quality in ${formatLocation(location)} (local time ${air.time})`,

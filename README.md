@@ -6,12 +6,12 @@ An MCP server that gives AI assistants (Claude Desktop, Claude Code, Cursor) liv
 
 ## Tools
 
-| Tool | Input | Returns |
-| --- | --- | --- |
-| `search_location` | `query`, `count` (1-10) | Matching places with coordinates, region, country, timezone |
-| `get_current_weather` | `location`, `units` | Conditions, temperature, feels like, humidity, precipitation, wind |
-| `get_forecast` | `location`, `days` (1-7), `units` | Daily highs and lows, rain chance, wind, UV, sunrise and sunset |
-| `get_air_quality` | `location` | European and US AQI, PM2.5, PM10, ozone, nitrogen dioxide |
+| Tool                  | Input                             | Returns                                                            |
+| --------------------- | --------------------------------- | ------------------------------------------------------------------ |
+| `search_location`     | `query`, `count` (1-10)           | Matching places with coordinates, region, country, timezone        |
+| `get_current_weather` | `location`, `units`               | Conditions, temperature, feels like, humidity, precipitation, wind |
+| `get_forecast`        | `location`, `days` (1-7), `units` | Daily highs and lows, rain chance, wind, UV, sunrise and sunset    |
+| `get_air_quality`     | `location`                        | European and US AQI, PM2.5, PM10, ozone, nitrogen dioxide          |
 
 `units` is `metric` (default) or `imperial`. There is also one prompt, `plan_my_day` (`location`, optional `plans`), that asks the model to plan a day around the weather.
 
@@ -61,9 +61,9 @@ npx @modelcontextprotocol/inspector node dist/index.js
 
 ## Versions
 
-| Version | Stack |
-|---|---|
-| v1 | Express chatbot with LangChain, LangGraph, OpenAI and OpenWeatherMap |
-| v2 | MCP server (stdio and HTTP) with Open-Meteo, no API keys |
+| Version | Stack                                                                |
+| ------- | -------------------------------------------------------------------- |
+| v1      | Express chatbot with LangChain, LangGraph, OpenAI and OpenWeatherMap |
+| v2      | MCP server (stdio and HTTP) with Open-Meteo, no API keys             |
 
 Not in git yet, so there are no tags.

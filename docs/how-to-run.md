@@ -15,13 +15,13 @@ pnpm build          # compiles src/ to dist/
 
 ## Commands
 
-| Command | What it does |
-| --- | --- |
-| `pnpm start` | Runs over stdio. A client normally starts this for you. |
-| `pnpm start:http` | Streamable HTTP on http://127.0.0.1:3000/mcp |
-| `node dist/index.js --http --port 4000` | HTTP on another port |
-| `pnpm inspect` | Opens the MCP Inspector against the stdio server |
-| `pnpm watch` | Recompiles on change |
+| Command                                 | What it does                                            |
+| --------------------------------------- | ------------------------------------------------------- |
+| `pnpm start`                            | Runs over stdio. A client normally starts this for you. |
+| `pnpm start:http`                       | Streamable HTTP on http://127.0.0.1:3000/mcp            |
+| `node dist/index.js --http --port 4000` | HTTP on another port                                    |
+| `pnpm inspect`                          | Opens the MCP Inspector against the stdio server        |
+| `pnpm watch`                            | Recompiles on change                                    |
 
 To test HTTP mode in the Inspector, start `pnpm start:http`, run `npx @modelcontextprotocol/inspector`, choose "Streamable HTTP" and enter `http://127.0.0.1:3000/mcp`.
 
@@ -29,10 +29,10 @@ To test HTTP mode in the Inspector, start `pnpm start:http`, run `npx @modelcont
 
 None are required. These only matter for HTTP mode (see `.env.example`):
 
-| Var | Default | Purpose |
-| --- | --- | --- |
-| `MCP_TRANSPORT` | stdio | Set to `http` to behave like `--http` |
-| `PORT` | 3000 | HTTP port when `--port` is not given |
+| Var             | Default | Purpose                               |
+| --------------- | ------- | ------------------------------------- |
+| `MCP_TRANSPORT` | stdio   | Set to `http` to behave like `--http` |
+| `PORT`          | 3000    | HTTP port when `--port` is not given  |
 
 ## If something doesn't work
 
