@@ -67,4 +67,4 @@ npx @modelcontextprotocol/inspector node dist/index.js
 | v1      | Express chatbot with LangChain, LangGraph, OpenAI and OpenWeatherMap |
 | v2      | MCP server (stdio and HTTP) with Open-Meteo, no API keys             |
 
-v1 was never in git, so it has no tag. `main` holds the code as it was when the repo was created; `v2` has the tested version.
+v1 was never in git, so it has no tag; the first commit holds the code as it was found. v2 is on `main`, tag `v2.0.0`.
