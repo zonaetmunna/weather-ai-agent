@@ -41,5 +41,6 @@
 		"open-meteo",
 		"air-quality"
 	],
-	"license": "MIT"
+	"license": "MIT",
+	"packageManager": "pnpm@12.26.0"
 }
